@@ -91,6 +91,19 @@ All colors MUST be HSL.
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Gift card color palette */
+    --gift-primary: 338 100% 50%;
+    --gift-primary-foreground: 0 0% 100%;
+    --gift-secondary: 271 76% 53%;
+    --gift-accent: 197 100% 50%;
+    --gift-success: 142 76% 36%;
+    
+    /* Gradients for gift cards */
+    --gradient-magic: linear-gradient(135deg, hsl(var(--gift-primary)), hsl(var(--gift-secondary)));
+    --gradient-ocean: linear-gradient(135deg, hsl(var(--gift-accent)), hsl(var(--gift-secondary)));
+    --gradient-sunset: linear-gradient(135deg, #ff6b6b, #feca57);
+    --gradient-forest: linear-gradient(135deg, #667eea, #764ba2);
   }
 }
 
