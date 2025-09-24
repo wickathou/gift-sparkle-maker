@@ -14,13 +14,60 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      gift_cards: {
+        Row: {
+          amount: number | null
+          background_data: Json
+          background_type: string
+          created_at: string
+          currency: string | null
+          expires_at: string | null
+          id: string
+          message: string | null
+          recipient_name: string | null
+          sender_name: string | null
+          title: string
+          unique_code: string
+        }
+        Insert: {
+          amount?: number | null
+          background_data: Json
+          background_type: string
+          created_at?: string
+          currency?: string | null
+          expires_at?: string | null
+          id?: string
+          message?: string | null
+          recipient_name?: string | null
+          sender_name?: string | null
+          title: string
+          unique_code?: string
+        }
+        Update: {
+          amount?: number | null
+          background_data?: Json
+          background_type?: string
+          created_at?: string
+          currency?: string | null
+          expires_at?: string | null
+          id?: string
+          message?: string | null
+          recipient_name?: string | null
+          sender_name?: string | null
+          title?: string
+          unique_code?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      generate_gift_card_code: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
     }
     Enums: {
       [_ in never]: never
