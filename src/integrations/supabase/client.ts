@@ -2,8 +2,16 @@
 import { createClient } from '@supabase/supabase-js';
 import type { Database } from './types';
 
-const SUPABASE_URL = "https://epkvgffxcfdatqhovvvk.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVwa3ZnZmZ4Y2ZkYXRxaG92dnZrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3MTgzNzgsImV4cCI6MjA3NDI5NDM3OH0.dwwAk5NfVpVMRmyPWYHw3uKFP5dT9mx-HfqN6NEKgqM";
+
+
+// const SUPABASE_URL = "https://epkvgffxcfdatqhovvvk.supabase.co" ;
+// const SUPABASE_PUBLISHABLE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVwa3ZnZmZ4Y2ZkYXRxaG92dnZrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3MTgzNzgsImV4cCI6MjA3NDI5NDM3OH0.dwwAk5NfVpVMRmyPWYHw3uKFP5dT9mx-HfqN6NEKgqM";
+
+const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL ;
+const SUPABASE_PUBLISHABLE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
+console.log(SUPABASE_PUBLISHABLE_KEY)
+console.log(SUPABASE_URL)
+console.log('THIS IS A TEST NOW')
 
 // Import the supabase client like this:
 // import { supabase } from "@/integrations/supabase/client";
